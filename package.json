@@ -1,0 +1,33 @@
+{
+  "name": "sciencediagrammaker-mcp",
+  "version": "1.0.0",
+  "description": "MCP server & Agent Skill for Science Diagram Maker — generate publication-ready Nature/Science/Cell scientific figures, check journal figure specs, and access 15 free interactive lab diagram tools.",
+  "homepage": "https://sciencediagrammaker.org/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/w1207057181-lab/sciencediagrammaker-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/w1207057181-lab/sciencediagrammaker-mcp/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "sciencediagrammaker-mcp": "./index.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "scientific-figures",
+    "science-diagram",
+    "biorender-alternative",
+    "graphical-abstract",
+    "research-tools",
+    "nature-figures",
+    "ai-science"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
